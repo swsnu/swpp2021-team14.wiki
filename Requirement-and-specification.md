@@ -216,60 +216,60 @@ Acceptance test:
 
 ## User Interface Requirements
 ### Login Page
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/login.png)
 
 ### Main Page
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/main_page.png)
 
 #### Main menu in  main page
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/main_menu_in_main_page.png)
 
 #### Timeframe Statistics from main page
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/main_page_statistics.png)
 
 ### Personal Setting
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/personal_setting.png)
 
 ### User Info
 
 
 #### User information: Body statistics
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/user_information_body_statistics.png)
 
 #### User information: Big 3 statistics
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/user_infromation_big3.png)
 
 ### Exercise List
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_bodypart.png)
 
 #### Can search with body part
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_exercise_type.png)
 
 #### Can search with Exercise Type
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_tag.png)
 
 #### Can filter with Tags
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_tag_filtering.png)
 
 #### Can filter exercises which are marked as favorite
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_favorite.png)
 
 #### Statistics about filtered exercises
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_partial_statistics.png)
 
 #### Can add new exercise
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/add_exercise.png)
 
 #### Can add new body part
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/add_exercise_new_bodypart.png)
 
 #### Can add new exercise type
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/add_exercise_new_exercise_type.png)
 
 ### Detail Page of Selected Exercise
-
 #### Can add new tag
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_detail.png)
 
 ### Exercise List of Specific Date
-
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/specific_date.png)
 ##### 
