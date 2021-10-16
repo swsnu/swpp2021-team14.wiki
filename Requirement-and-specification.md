@@ -87,6 +87,48 @@ This is where our FitVox service differentiates from other workout logging servi
     * WHEN the user inputs updated info
     * THEN the user can check the “User info” again to check updated info
 
+#### Feature: Personal workout history(Sprint 5)
+* Actors: User, logged in
+* Preconditions: User must be logged in
+* Triggers: User clicks “Personal workout history”
+* Scenario:
+    * The user’s workout statistics are displayed
+    * The user can reset the statistics
+    * The user can set the timeframe for the statistics to be collected from 
+* Acceptance test
+    * GIVEN that the user clicks “Personal workout history”
+    * THEN the user’s workout statistics are displayed
+    * WHEN the user clicks “Reset”
+    * THEN the user’s collected statistics are deleted, and displays the default(null)
+    * WHEN the user clicks “Set statistics timeframe”
+    * THEN the system gets the user input for timeframe(Week, month, year)
+    * THEN the data is displayed for the input timeframe
+
+
+#### Feature: Voice Partner Personalization(Sprint 5)
+* Actors: User, logged in
+* Preconditions: User must be logged in
+* Triggers: The user selects the “Voice Partner Personalization menu”
+* Scenario:
+    * The user selects a BGM from the PC to be put into the playlist
+    * The user selects a TTS voice setting
+    * The user selects a voice sample to be synchronized into TTS
+* Exceptions:
+    * Input file is not an audio file
+    * Input sample cannot be extracted from
+
+* Acceptance test
+    * GIVEN that the user selects the “Personalization” menu
+    * THEN a screen for taking an audio file input should pop up
+    * WHEN an audio file is selected
+   * WHEN BGM is selected
+    * THEN the music playlist should be updated
+    * WHEN voice sample is selected
+    * THEN the Voice Partner tries to make a working TTS from the sample
+     * WHEN the user selects a template voice
+    * THEN the Voice Partner sets the TTS to selected template
+  
+
 
 ###
 
