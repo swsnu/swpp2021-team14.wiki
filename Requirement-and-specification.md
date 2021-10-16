@@ -133,7 +133,57 @@ This is where our FitVox service differentiates from other workout logging servi
 ###
 
 ### Calendar 
+Feature: Calendar mechanics(Sprint 2)
 
+Trigger:
+
+- The user navigates the calendar
+- The user clicks a date on calendar
+
+Scenario:
+
+- The user can navigate the calendar to a specific date
+- The user can click a date to see the details for the date
+- If no workout log exists for that date, displays “No exercise done”
+
+Acceptance test
+
+- Given that user clicks a navigation button(previous, next) on the calendar
+- Then calendar changes to the previous, or next month
+- When the user clicks a random date on calendar page
+- Then the calendar displays the details for the date
+
+Feature: Workout Summary(Sprint 5)
+
+Trigger: The user loads the summary page through various methods in the system
+
+Scenario:
+
+- The page displays the summary for the workout done on that date
+- The summary includes the exercises done, and the body parts trained by exercise done
+
+Acceptance test
+
+- Given that the system has the methods to load the summary page
+- When the user launches the method to load the page
+- Then the summary page loads, displaying the summary for the workout
+
+Feature: Workout statistics(Sprint 5) 
+
+Trigger: The user clicks “Stats” from the calendar
+
+Scenario:
+
+- Displays the workout statistics for a specific timeframe
+- The default timeframe is a week from current date
+- The user can change the timeframe
+
+Acceptance test:
+
+- Given that the user clicks “Stats”
+- Then the stats for timeframe setting are displayed
+- When user sets the timeframe for the stats
+- Then stats are updated for the timeframe
 ###
 
 ### Exercise List
