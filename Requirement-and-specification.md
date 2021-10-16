@@ -4,10 +4,19 @@
 ## Project Abstract
 FitVox is a web service that utilizes TTS and voice recognition to enhance fitness log experience. The original ideas for the major features of FitVox include calendar system for the fitness log, user specific settings, a system to log how fit the user's body became, exercise guides and recommendations, TTS partner to act as a pacemaker and voice recognition system. The calendar system acts as the mainframe for FitVox. There, the user can check the basic log for the exercise session, or set future schedules for next workout sessions. The exercise menu has various functions, from exercise guides to setting exercise sessions, which include a search system for the exercise to be set. The Voice Partner utilizes TTS and voice recognition to create a virtual partner to act as a pacemaker, and an assistant to act through various menus and settings.
 ##
-##Document Revision History
+## Document Revision History
 Rev. 1.0 2021-10-16 - initial version
 ##
-##Customer 
 
-##Competitive Landscape
+## Customer 
+
+##
+
+## Competitive Landscape
+Recently, the interest toward fitness and bodybuilding has grown significantly. Therefore, as logging everyday workout is necessary to motivate steady exercise and trigger the  muscle growth, several services to log everyday workout have been released and widely used. BUNN.FIT, RepCount, LIFE AID, Body Calendar are primary services in Korea that provide workout logging. These services enable users to log their every day workout and see their own statistics for weight, volume, and 1RM. Some of the services even provide timers to check break times, or provide useful information about each type of exercises.
+
+However, those preexisting log services have several drawbacks. First, the types of exercises you can log are predetermined, hard to be customized, and are presented in an inconvenient way. Secondly, actions, such as logging or setting/checking the timer during exercise, interrupts the exerciser's flow in exercising.
+
+This is where our FitVox service differentiates from other workout logging services. First, we provide better logging services.  Specifically, we will enable the user to choose their own level and to easily add their own custom exercise to the exercise list. Also we will categorize exercises through various tags that user can edit rather than simply listing them as in current services. This will enable easier search and richer statistics for the exercises. Second, we will provide the voice partner that will help the user during the everyday workout. Based on the pre-written exercise plan or the voice input by the user, the voice partner  will count the repetitions for each set, notify the break time, and automatically log the workout. This will help user to concentrate more on the exercise itself.
+##
 
