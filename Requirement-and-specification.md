@@ -214,6 +214,57 @@ Acceptance test:
 
 ###
 
+### TTS Partner
+Feature: Count partner(Sprint 4)
+
+Precondition:
+
+- An exercise list for the day exists
+
+Trigger: The user starts the Voice Partner 
+
+Scenario:
+
+- The TTS system counts the expected workout number, and rests on expected intermission, based on set speed.
+- The TTS system can take vocal input commands such as FF, Slow down, and Stop.
+- If the exercise list is done, the TTS system can take vocal input and can stop, or loop
+
+Acceptance test:
+
+- Given that user sets an exercise list
+- When the user starts the “Voice partner”
+- Then the “Count partner” starts counting expected workout number, based on set pace
+- When the vocal inputs are entered
+- Then the pace can slow down, go faster, or stop.
+- When the set exercise list is done
+- Then the vocal input to loop the list restarts the count again.
+
+Feature: Vocal exercise list update(Sprint 5)
+
+Precondition: 
+
+- Voice Partner is enabled
+- No exercise list for the day exists
+
+Trigger: The user enters the vocal command to modify the exercise list
+
+Scenario:
+
+- The user enters an exercise type, pace, and workout load.
+- The input vocal command adds the input to the exercise list
+
+Exceptions:
+
+- The input exercise does not exist
+- The input does not specify all the info to save the exercise to the list
+
+Acceptance test
+
+- Given that there is no exercise list present
+- When the user says the command for adding an exercise
+- Then the exercise should be added correctly
+###
+
 ## User Interface Requirements
 ### Login Page
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/login.png)
