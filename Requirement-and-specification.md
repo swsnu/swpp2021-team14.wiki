@@ -208,61 +208,163 @@ Acceptance test:
     * WHEN the User doesn't select any icon for the muscle type
     * THEN the icons for the muscle types should be still displayed on the page
 ####
+#### Feature: Categorizing the exercises using the additional tags (Sprint 3)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the Exercise List page, or in the page to select the exercise to add on the day's workout. The muscle and general exercise type is already selected and corresponding exercise entries are displayed.
+* Trigger: User adds the tag in the search bar
+* Scenario:
+	* 1. The user adds the tag in the search bar
+	* 2. Only entries that matches the tag are left on the page
+* Exceptions: 
+	* The user inputs the tag that matches no exercise in database
+* Acceptance Test:
+	* GIVEN that the User is on the Exercise List page and selected the muscle type 'Chest' and exercise type 'Bench Press'
+	* WHEN the User adds the tag "Barbell" on the search bar
+	* THEN only the entries for bench presses using barbell such as inclined bench press, declined bench press, flat bench press should be left on the screen
+	
+	* GIVEN that the User is on the Exercise List page and selects the muscle type 'Chest' and exercise type 'Bench Press'	
+	* WHEN the User adds the tag 'Cable" on the search bar which matches with no candidates
+	* THEN none of the exercise entry should remain on the screen
+####
+
+#### Feature: Checking the details for selected exercise (Sprint 3)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the Exercise List page.  The muscle and general exercise type is already selected, and some tags are added so that the corresponding exercise entries are displayed.
+* Trigger: User clicks one exercise entry
+* Scenario:
+	* 1. As the user clicks the entry, the user is moved to the detail page for the exercise
+	* 2. The Exercise detail page shows the picture that shows the motion of bench press, and the chart indicating selected statistics.
+	* 3. You can select the statistic indicated in the chart(1RM or volume, default is volume)
+* Acceptance Test:
+	* GIVEN that the User is on the Exercise List page and selects the muscle type 'Chest' and exercise type 'Chest Press'
+	* WHEN the User clicks the entry for the 'Flat Bench Press'
+	* THEN the user should be redirected to the exercise detail page, and should be able to see the chart indicating volumes for the bench press, and be able to see the picture that shows the motion of bench press
+	* WHEN the User clicks the 1RM button under the chart
+	* THEN the user should be able to see the 1RM record is displayed on the chart
+####
+
+#### Feature: Showing integrated statistics for selected exercises (Sprint 3)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the Exercise List page.  The muscle and general exercise type is already selected, and some tags are added so that the corresponding exercise entries are displayed.
+* Trigger: The User clicks the "See integrated statistics" button
+* Scenario:
+	* User can see the selected statistics for selected exercises in the chart
+	* User can select different statistics to display together.
+* Exception: 
+	* The are no exercise entries that match the given condition
+* Acceptance Test
+	* GIVEN that the User is on the Exercise List page and selects the muscle type 'Chest' and the exercise type 'Bench Press', and adds the tag 'barbel'
+	* WHEN the User clicks the button "See integrated statistics"
+	* THEN the user should be able to see the charts indicating selected statistics(1RM or volume) for bench press, declined bench press, inclined bench press.
+	
+	* GIVEN that the User is on the Exercise List page and selects the muscle type 'Chest' and exercise type 'Bench Press'
+	* WHEN the User adds the tag 'Cable" on the search bar which matches no candidates
+	* THEN none of the exercise entry should be left on the screen, and "See integrated statistics button" should be disabled.
+####
+
+#### Feature: Adding new exercise (Sprint 3)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the Exercise List page.  
+* Trigger: User clicks the "Add new Exercise" button
+* Scenario:
+	* The form to give information about new exercise is displayed
+	* The user should input exercise name, choose the related muscle types and exercise types, add tags and pictures, and confirm
+	* Then, a new exercise entry is created and added to the list.
+* Exceptions: User does not fill all areas for the exercise form
+* Acceptance Test: 
+	* GIVEN that the User is on the Exercise List page
+	* WHEN the user hits the button "Add new Exercise", and chooses the muscle type 'Back', general exercise type 'row', and the tag 'band'
+	* THEN a new exercise is added to the exercise list and can be searched, logged by selecting icon 'Back', 'Row', and the tag 'band'.
+
+	* GIVEN that the user does not input all the required areas for the new exercise
+	* WHEN the user hits the button "Add new Exercise"
+	* THENError message should display
+
+#### Feature: Adding new tags for the exercise (Sprint 3)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the detail page for an exercise
+* Trigger: the user clicks "Add new tag" button with the tag content
+* Scenario
+	* A new tag with the tag content submitted is added to the exercise
+	* The exercise can be searched using that tag from then
+* Acceptance Test: 
+	* GIVEN that the User is on the detail page for barbel row 
+	* WHEN the user hits the button "Add new tag" and writes the tag "barbel"
+	* THEN the barbel row has the new tag "barbel", and the user moves to Exercise List page
+	* THEN the barbel row will showed if we select icon 'Back' and 'Row', and add tag the tag barbel
+	
+#### Feature: Bookmarking exercises (Sprint 3)
+* Actors: User logged in
+* Preconditions: User must be logged in, user must be in the Exercise list page, and selects the muscle type and exercise types so that the exercise entries are displayed
+* Trigger: User clicks the star icon in the exercise entry
+* Scenario
+	* The star is filled, and the exercise is added to bookmark
+	* If we click bookmark button in the exercise list , added exercise will be displayed
+* Acceptance Test
+	* GIVEN that the User is on the Exercise List page and selected the muscle type 'Chest' and exercise type 'Bench Press'
+	* WHEN the user it the star icon on the entry 'Flat Bench Press'
+	* THEN the user can see flat bench press added when the user click "See Bookmark" in the exercise list page
+#### 
+
 ###
 
 ### Logging for specific day
 
-###
+#### Feature: Showing the exercise log for the specific day (Sprint 4)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the log page for specific day
+* Trigger: User clicks a specific day
+* Scenario: 
+* When user is redirected to the log page for a specific day by clicking the calendar, the exercise log for that day should be shown
+* Acceptance Test: 
+* GIVEN that the User in the calendar page
+* WHEN the user clicks day 10/16
+* THEN the user is redirected to the log page for day 10/16 and the log information is displayed
+####
 
-### TTS Partner
-Feature: Count partner(Sprint 4)
+#### Feature: Adding exercise log for the specific day (Sprint 4)
+* Preconditions: User must be logged in, user must be in the log page for specific day
+* Trigger: User clicks the add button
+* Scenario:
+	* The list of exercise identical to exercise list page is displayed, except that there is no add new article and show integrated statistics button
+	* The user can search the exercise entry in the same way as in the article list page
+	* If the user clicks an exercise entry, add the corresponding exercise to the log of the day
+	* The user can add sets for each exercise by specifying the weight, repetitions, and break times.
+* Acceptance Test
+	* GIVEN that the User is in the page for the log of 10/16
+	* WHEN the user selects the muscle type 'Chest' and the exercise type 'Bench Press' and clicks the entry 'Flat Bench Press'
+	* THEN the exercise 'Flat Bench Press' should be added to the log of 10/16
+	* WHEN the user clicks "add set" button and inputs 60kg, 8 repetitions, 2 minute break as additional information
+	* THEN the record for the set is added to the log of 10/16
+####
 
-Precondition:
+#### Feature: Writing memos for the day (Sprint 4)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the log page for specific day
+* Trigger: User clicks the memo button
+* Scenario
+	* A new memo is created
+	* User can write the content for the memo
+	* The user can check memos later by clicking the memo
+* Acceptance Test: 
+	* GIVEN that the User in the page for the log of 10/16
+	* WHEN the User clicks the memo and writes down "I have some pain on my ankle when I squat"
+	* THEN the memo is written and user can check it in the memo tab
+####
 
-- An exercise list for the day exists
-
-Trigger: The user starts the Voice Partner 
-
-Scenario:
-
-- The TTS system counts the expected workout number, and rests on expected intermission, based on set speed.
-- The TTS system can take vocal input commands such as FF, Slow down, and Stop.
-- If the exercise list is done, the TTS system can take vocal input and can stop, or loop
-
-Acceptance test:
-
-- Given that user sets an exercise list
-- When the user starts the “Voice partner”
-- Then the “Count partner” starts counting expected workout number, based on set pace
-- When the vocal inputs are entered
-- Then the pace can slow down, go faster, or stop.
-- When the set exercise list is done
-- Then the vocal input to loop the list restarts the count again.
-
-Feature: Vocal exercise list update(Sprint 5)
-
-Precondition: 
-
-- Voice Partner is enabled
-- No exercise list for the day exists
-
-Trigger: The user enters the vocal command to modify the exercise list
-
-Scenario:
-
-- The user enters an exercise type, pace, and workout load.
-- The input vocal command adds the input to the exercise list
-
-Exceptions:
-
-- The input exercise does not exist
-- The input does not specify all the info to save the exercise to the list
-
-Acceptance test
-
-- Given that there is no exercise list present
-- When the user says the command for adding an exercise
-- Then the exercise should be added correctly
+#### Feature: Recording the body weight, Skeletal Muscle mass, body fat percentage of the day (Sprint 4)
+* Actors: User, logged in
+* Preconditions: User must be logged in, user must be in the log page for a specific day
+* Trigger: User clicks the record condition button
+* Scenario:
+	* Input form to write body weight, Skeletal Muscle mass, body fat percentage is displayed
+	* When the user fills in the form, the record is added to database.
+	* User can check the information in the log page, and the user info page.
+* Acceptance Test:
+	* GIVEN that the User is in the page for the log of 10/16
+	* WHEN the User clicks the record condition button and writes 75kg for body weight, 36kg for skeleton muscle mass, and 13% for body fat percentage
+	* THEN the corresponding record is shown on the log page, and is added into the statistics in the user info page
+####
 ###
 
 ## User Interface Requirements
