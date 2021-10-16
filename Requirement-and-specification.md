@@ -39,6 +39,23 @@ This is where our FitVox service differentiates from other workout logging servi
     * WHEN given input does not match existing user
     * THEN return error message
 
+#### Feature: Create user data (Spint2)
+* Actors: User, not logged-in
+* Precondition: User must be not logged in
+* Triggers: User clicks “Create account”
+* Scenario:
+    * The page displays “Create account” form
+    * If user inputs all info and clicks create account, saves the account data to the database
+* Exceptions: 
+    * The user does not input all the required form
+* Acceptance test
+    * GIVEN that the user fills all the required form
+    * WHEN the user clicks create account
+    * THEN the user should see “Account created” message
+    * WHEN given input does not have all the required fields filled
+    * THEN return error message
+
+
 
 ### 
 
