@@ -368,6 +368,9 @@ Acceptance test:
 ###
 
 ## User Interface Requirements
+### Story Board
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/storyboard.png)
+
 ### Login Page
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/login.png)
 
