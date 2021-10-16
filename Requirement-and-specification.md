@@ -61,6 +61,33 @@ This is where our FitVox service differentiates from other workout logging servi
 
 ### Personal Settings
 
+#### Feature: Setting workout level(Sprint3)
+* Actors: User, logged in
+* Precondition: User should be logged in
+* Triggers: User clicks “Hardness”
+* Scenario:
+    * Displays the predefined workout level, from novice to expert
+    * The user should be able to select one and save the change
+* Acceptance test
+    * GIVEN that the user selects a workout level
+    * WHEN the user selects a different workout level
+    * THEN the “Hardness” feature should change
+    * THEN if the user checks “Recommended exercise” feature, it should reflect the change, in recommended exercise by exercise level
+
+#### Feature: User information(Sprint 5)
+* Actors: User, logged in
+* Preconditions: User must be logged in
+* Triggers: User clicks “User info”
+* Scenario:
+    * The page displays the currently input user info (Such as: body weight, body muscle percentage, weight for 3 major workouts, etc.)
+    * The user should be able to overwrite the existing info (default: null)
+* Acceptance test
+    * GIVEN that the user clicks “User info”
+    * THEN the user’s information should be displayed
+    * WHEN the user inputs updated info
+    * THEN the user can check the “User info” again to check updated info
+
+
 ###
 
 ### Calendar 
