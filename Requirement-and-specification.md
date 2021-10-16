@@ -20,3 +20,7 @@ However, those preexisting log services have several drawbacks. First, the types
 This is where our FitVox service differentiates from other workout logging services. First, we provide better logging services.  Specifically, we will enable the user to choose their own level and to easily add their own custom exercise to the exercise list. Also we will categorize exercises through various tags that user can edit rather than simply listing them as in current services. This will enable easier search and richer statistics for the exercises. Second, we will provide the voice partner that will help the user during the everyday workout. Based on the pre-written exercise plan or the voice input by the user, the voice partner  will count the repetitions for each set, notify the break time, and automatically log the workout. This will help user to concentrate more on the exercise itself.
 ##
 
+## User Stories
+
+##
+
