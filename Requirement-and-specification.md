@@ -123,5 +123,61 @@ This is where our FitVox service differentiates from other workout logging servi
 ###
 
 ## User Interface Requirements
+### Login Page
+
+
+### Main Page
+
+
+#### Main menu in  main page
+
+
+#### Timeframe Statistics from main page
+
+
+### Personal Setting
+
+
+### User Info
+
+
+#### User information: Body statistics
+
+
+#### User information: Big 3 statistics
+
+
+### Exercise List
+
+#### Can search with body part
+
+
+#### Can search with Exercise Type
+
+
+#### Can filter with Tags
+
+
+#### Can filter exercises which are marked as favorite
+
+
+#### Statistics about filtered exercises
+
+
+#### Can add new exercise
+
+
+#### Can add new body part
+
+
+#### Can add new exercise type
+
+
+### Detail Page of Selected Exercise
+
+#### Can add new tag
+
+
+### Exercise List of Specific Date
 
 ##### 
