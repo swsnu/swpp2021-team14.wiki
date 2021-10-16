@@ -22,7 +22,28 @@ This is where our FitVox service differentiates from other workout logging servi
 
 ## User Stories
 ### Log In
+Feature: User Authentication (Sprint2)
 
+Actors: User, not logged-in
+
+Precondition: User must be not logged in
+
+Trigger: User inputs ID and Password and clicks “login”
+
+Scenario:
+
+If all inputs are correct, logs in the user
+
+Exceptions:
+
+The user input does not match any existing account
+
+Acceptance test:
+
+- Given that the user inputs both the ID and password
+- When the user clicks login
+- Then Logs the user in if correct
+- Returns error message when given input does not match existing user
 ### 
 
 ### Personal Settings
