@@ -39,7 +39,7 @@ This is where our FitVox service differentiates from other workout logging servi
     * WHEN given input does not match existing user
     * THEN return error message
 
-#### Feature: Create user data (Spint2)
+#### Feature: Creating user data (Spint2)
 * Actors: User, not logged-in
 * Precondition: User must be not logged in
 * Triggers: User clicks “Create account”
