@@ -21,25 +21,25 @@ This is where our FitVox service differentiates from other workout logging servi
 ##
 
 ## User Stories
-## Log In
+### Log In
 
-## 
+### 
 
-## Personal Settings
+### Personal Settings
 
-##
+###
 
-## Calendar 
+### Calendar 
 
-##
+###
 
-## Exercise List
+### Exercise List
 
-##
+###
 
-## Logging for specific day
+### Logging for specific day
 
-##
+###
 
 ## User Interface Requirements
 
