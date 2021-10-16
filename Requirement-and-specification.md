@@ -58,6 +58,41 @@ Acceptance test:
 
 ### Exercise List
 
+#### : Categorizing exercises, first with the trained muscle type, then with the general exercise type (Sprint 3) 
+*Actors: User, logged in
+
+*Preconditions: User must be logged in, and the user must be in the Exercise List page, or in the page to select the exercise to add on the day's workout
+
+*Triggers:  User clicks the icon of the muscle type, then clicks the icon of the exercise type.
+
+*Scenario:
+
+    *1. As the icon of muscle type is clicked, the icons of general exercise types that belongs to that muscle type is displayed on the page.
+    *2. User should be able to choose the general exercise type by clicking the icon
+    *3. As a general exercise type icon is clicked, the entries for specific exercise types are displayed on the page.
+
+*Exceptions: 
+
+    *When the user doesn't click any icons for muscle type or exercise types
+
+* Acceptance test
+
+    *GIVEN that the User is on the Exercise List page
+
+    *WHEN the User selects the icon for muscle type 'Chest'
+
+    *THEN the icons for the general exercise types for the chest such as 'Bench Press'  and 'Dip' should appear on the screen
+
+    *WHEN the User selects the icon for 'Bench Press'
+
+    *THEN the entries for the various types of bench presses such as 'Dumbell Press' and 'Flat Bench Press' appear on the screen
+
+    *GIVEN that the User is on the Exercise List page
+
+    *WHEN the User doesn't select any icon for the muscle type
+
+    *THEN the icons for the muscle types should be still displayed on the page
+####
 ###
 
 ### Logging for specific day
