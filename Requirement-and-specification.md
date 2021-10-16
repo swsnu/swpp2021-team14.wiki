@@ -58,7 +58,7 @@ Acceptance test:
 
 ### Exercise List
 
-#### Categorizing exercises, first with the trained muscle type, then with the general exercise type (Sprint 3) 
+#### Feature: Categorizing exercises, first with the trained muscle type, then with the general exercise type (Sprint 3) 
 * Actors: User, logged in
 * Preconditions: User must be logged in, and the user must be in the Exercise List page, or in the page to select the exercise to add on the day's workout
 * Triggers:  User clicks the icon of the muscle type, then clicks the icon of the exercise type.
