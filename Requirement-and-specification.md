@@ -22,6 +22,7 @@ This is where our FitVox service differentiates from other workout logging servi
 
 ## User Stories
 ### Log In
+###
 Feature: User Authentication (Sprint2)
 
 Actors: User, not logged-in
@@ -44,6 +45,7 @@ Acceptance test:
 - When the user clicks login
 - Then Logs the user in if correct
 - Returns error message when given input does not match existing user
+###
 ### 
 
 ### Personal Settings
