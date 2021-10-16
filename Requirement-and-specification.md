@@ -9,7 +9,7 @@ Rev. 1.0 2021-10-16 - initial version
 ##
 
 ## Customer 
-
+Anyone who is interested in fitness, and want to motivate steady exercise and to trigger muscle growth by logging their everyday workout will be our potential customer. Especially, users who are experiencing difficulties while using current workout log system due to complex usage and who want to customize their own exercise lists for logging will be our target customers. Also, users who want to get aid such as counting repetitions during their everyday workout, and users who do not want to interrupted mid-exercise by having to log, check break time, and other nuisances during their workout will be our target customers.
 ##
 
 ## Competitive Landscape
@@ -21,6 +21,26 @@ This is where our FitVox service differentiates from other workout logging servi
 ##
 
 ## User Stories
+## Log In
+
+## 
+
+## Personal Settings
 
 ##
 
+## Calendar 
+
+##
+
+## Exercise List
+
+##
+
+## Logging for specific day
+
+##
+
+## User Interface Requirements
+
+##### 
