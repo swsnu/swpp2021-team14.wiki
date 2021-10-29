@@ -195,6 +195,21 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 - Let users add new workout in specific date.
 
 ### Controller
+| View                 | Controller                                                   | Model                                                 |
+| -------------------- | ------------------------------------------------------------ | ----------------------------------------------------- |
+| Login                | /api/user/:id/<br /><br />GET validation info<br />PUT logged in | User                                                  |
+| Create Account       | /api/user/<br /><br />POST new user                          | User                                                  |
+| Forget Password      | /api/user/:id/<br /><br />GET user email to send password    | User                                                  |
+| Main                 | /api/user/:id/workout_list/<br /><br />GET workout list to display on the calendar | Workout List                                          |
+| Timeframe Statistic  | /api/user/:id/statistics/<br /><br />GET statistic for selected timeframe | Statistics                                            |
+| Personal Setting     | /api/user/:id/personal_settings/<br /><br />GET personal settings of the user<br />PUT modified personal settings | Personal Setting                                      |
+| User Information     | /api/user/:id/statistics/<br /><br />GET statistics for the user | Statistics                                            |
+| Exercise List        | /api/user/:id/exercise_list/<br />GET exercise lists for the user<br /><br />/api/user/Id/exercise_list/:exercise_id/<br />PUT bookmark an exercise | Exercise List(Per User)<br />Exercise Entry(Per User) |
+| Selected Statistics  | /api/user/:id/exercise_list/:exercise_id/1RMList/<br />/api/user/:id/exercise_list/:exercise_id/volumeList/<br /><br />GET 1RM/volume statistics for the selected exercises | Exercise Entry(Per User)                              |
+| Add Exercise List    | /api/user/:id/exercise_list/<br /><br />POST new exercise entry on the exercise list | Exercise List(Per User)                               |
+| Exercise Detail Page | /api/user/:id/exercise_list/:exercise_id/<br /><br />GET details about the selected exercise<br />PUT add new tags for the selected exercise | Exercise Entry(Per User)                              |
+| Workout Detail Page  | /api/user/:id/workout_list/:workout_id/<br /><br />GET details about the selected workout<br />POST new workout for the selected day | Workout Entry                                         |
+| Workout Add Page     | /api/user/:id/workout_list/:workout_id<br /><br />PUT add new exercise to the workout | Workout Entry                                         |
 
 ## Design Details
 We haven't discussed about deleting entries yet. We will add about deleting entries soon for both frontend design and backend design.
