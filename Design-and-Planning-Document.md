@@ -197,6 +197,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 ### Controller
 
 ## Design Details
+We haven't discussed about deleting entries yet. We will add about deleting entries soon for both frontend design and backend design.
 ### Frontend Design
 #### Containers
 ##### Login
@@ -600,6 +601,24 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 ##### Set
 * Show the weight, repetition, break time of the set of the exercise done in the workout
+
+### Backend Design
+
+| Model                    | API                                                   | GET                                                          | POST                                                         | PUT                                                          | DELETE |
+| ------------------------ | ----------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------ |
+| User                     | /api/user/                                            | X                                                            | Create new account                                           | X                                                            | X      |
+|                          | /api/user/:id/                                        | Get a specific userinfo when forget a password               | X                                                            | Login                                                        | X      |
+| Personal Settings        | /api/user/:id/personal_settings/                      | Get personal settings of a specific user                     | X                                                            | Modified Personal Setting                                    | X      |
+| Statistics               | /api/user/:id/statistics/                             | Get statistics of a specific user                            | X                                                            | Update statistics of a specific usesr                        | X      |
+| Exercise Entry(Default)  | /api/exercise/                                        | X                                                            | X                                                            | X                                                            | X      |
+| Exercise List(Per User)  | /api/user/:id/exercise_list/                          | Get exercise list of a specific user                         | Create exercise list from the default exercise entries when the user create account | Modify hardness Setting                                      | X      |
+| Exercise Entry(Per User) | /api/user/:id/exercise_list/:exercise_id/             | Get detail for the exercise of a specific user               | Add new exercise                                             | Bookmark a specific exercise                                 | X      |
+|                          | /api/user/:id/exercise_list/:exercise_id/exerciseTag/ | Get tags for the exercise of a specific user                 | Add new tag for a specific exercise                          | X                                                            | X      |
+|                          | /api/user/:id/exercise_list/:exercise_id/1RMList/     | Get 1RM statistics for the exercise of a specific user       | X                                                            | Update statistics based on the new workout                   | X      |
+|                          | /api/user/:id/exercise_list/:exercise_id/volumeList/  | Get volume statistics for the exercise of a specific user    | X                                                            | Update statistics based on the new workout                   | X      |
+| Workout Entry            | /api/user/:id/workout_list/:workout_id/               | Get workout detail of a specific user for a specific day     | Make Workout of a specific user for a new day                | Add new exercise to a workout of a specific user for a specific day | X      |
+|                          | /api/user/:id/workout_list/:workout_id/:set_id        | Get information about a specific set of a specific workout of a specific user for a specific day | Add new set to a  specific workout of a specific user for a specific day | X                                                            | X      |
+
 
 ## Implementation Plan
 
