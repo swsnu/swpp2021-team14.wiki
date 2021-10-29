@@ -15,7 +15,174 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 ### Model
 
 ### View
+#### Login Page(/login)
 
+![login](https://github.com/swsnu/swpp2021-team14/blob/main/images/Login_page.png)
+
+- Let users sign in with their account.
+- if users click log-in button and given email and password are valid, nevigate to main page.
+- if users click 'Create Account' button, nevigate to create account page.
+- If users click 'Forget Password' button, nevigate to forget password page.
+
+
+
+#### Create Account Page(/create_account)
+
+![create_account](https://github.com/swsnu/swpp2021-team14/blob/main/images/Create_Account.png)
+
+- Let users create their own account with their email address, password, and username.
+- Users should their password by re-typing their password.
+- If users click 'Create New Account' button, nevigate to main page when creation successes.
+
+
+
+#### Forget Password Page(/forget_password)
+
+![forget_password](https://github.com/swsnu/swpp2021-team14/blob/main/images/Forget_Password.png)
+
+- Let users find their password with email address which users enter for sign up.
+- After users click 'Send Password' button, send password through email to given email address.
+
+
+
+#### Main Page(/main)
+
+![main_page](https://github.com/swsnu/swpp2021-team14/blob/main/images/Main_page.png)
+
+- Let users can check their workout list day by day for current month.
+- If users click 'Previous Month' button or 'Next month' button, users can check workout list for previous month or next month.
+- Users can move to Workout Detail page by clicking specific date on calendar.
+- If users click 'Timeframe statatistics' button, negivate to Timeframe Statistics page.
+
+
+
+#### Main Menu
+
+![main_menu](https://github.com/swsnu/swpp2021-team14/blob/main/images/Main_Menu.png)
+
+- Users can use Menu with 'Menu' button.
+- If users click 'Personal Setting' button, nevigate to personal setting page.
+- If users click 'User Info' button, nevigate to user information page.
+- If users clcik 'Exercise List' button, nevigate to exercise list page.
+
+
+
+#### Timeframe Statistic(/time_stats)
+
+![timeframe stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Timeframe_Statistics.png)
+
+- Users can check statistics for exercises which are done between given time interval
+
+
+
+#### Personal Setting Page(/setting)
+
+![personal_setting](https://github.com/swsnu/swpp2021-team14/blob/main/images/Personal_Setting.png)
+
+- Users can check and modify their personal settings such as hardness, default break time, BGM of voice partner and voice setting of voice partner.
+- Users can choose specific hardness of exercise, BGM, and voice setting by using drop-down list.
+- If users click 'Change' button, save modified settings and adjust those settings in current page.
+- If users can go back to main page by clicking 'Home' button.
+
+
+
+#### User Information Page(/userinfo)
+
+##### Summary tab
+
+![User Information](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Summary).png)
+
+- Let users can get summary informations about Body and Big 3(Squat, Deadlift, Benchpress).
+- Users can move to 'Body Statistics' tab or 'Big 3' tab by clicking corresponding buttons.
+
+
+
+##### Body Statistics tab
+
+![user information body stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Body_Stats).png)
+
+- Let users check graphs of Body statistics such as 'Body weight', 'Skeletal Muscle Mass', and 'Body fat percentage'.
+- Users can toggle some graphs by clicking check-box.
+
+
+
+##### Big 3 tab
+
+![user information of big 3](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big%203).png)
+
+- Let users check graphs of statistics of Big 3, Squat, Deadlift, and Benchpress.
+- Users can toggle some graphs by clicking check-box of target entry.
+
+
+
+#### Exercise List Page(/exercise_list)
+
+##### General
+
+- If users click 'Add Exercise' button, nevigate to add exercise page.
+
+
+
+#### Search with muscle
+
+![Exercise List](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Muscle).png)
+
+- Let users search exercises with muscle they want to train.
+
+
+
+#### Search with exercise type
+
+![Exercise list type](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type).png)
+
+- Users can search more specifically by clicking  exercise type.
+
+
+
+#### Search with tags
+
+![Exercise list tag](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Tag).png)
+
+- Users can search exercises with tags.
+- Users can filter search results by clicking 'Favorite' button.
+- If users click 'Add tag' button, received tag is added to search bar and filter exercises with that tag.
+- If users click 'Selected Statistics' button, nevigate to selected statistics page. 
+
+
+
+### Selected Statistics Page(/exercise_list/stats)
+
+![selected stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Selected_Stats.png)
+
+- Let users get statistics about exercises which are filtered by searching sequence of exercise list page.
+
+
+
+### Add Exercise List Page(/exercise_list/add)
+
+![Add Exercise](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise.png)
+
+- Let users add their own exercises which not in exercise list.
+- Users can set exercise name.
+- Users can choose Body parts with drop-down list of body parts
+- Users can choose exercise type with drop-down list of selected body part.
+- Users can add new exercise type by typing new exercise type when users select 'Add new exercise type'  among drop-down list.
+- Users can add tags for exercise by typing tags and clicking add button.
+- Users can set that as favorite exercise.
+- Users can add picture of jesture of exercise by clicking  'Select Picture'.
+- Users can save new exercise by clicking 'Confirm' button after filling boxes.
+
+
+
+### Exercise Detail Page(/exercise_list/:exercise_name)
+
+
+
+### Workout Detail Page(/:yyyymmdd)
+
+
+
+### Workout Add Page(/:yyyymmdd/add)
 ### Controller
 
 ## Design Details
