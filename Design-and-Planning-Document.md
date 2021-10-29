@@ -14,4 +14,4 @@ Rev. 1.0 2021-10-30 - initial version
 ## Implementation Plan
 
 ## Testing Plan
-![login](https://github.com/swsnu/swpp2021-team14/blob/main/images/Login_page.png)
+
