@@ -525,7 +525,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* JSX tag type: button
 		*onClick: onStartVoicePartner
 
-*Function
+* Function
 	* onAddWorkout
 		* Redirect to /:yyyymmdd/add
 	* onStartVoicePartner
