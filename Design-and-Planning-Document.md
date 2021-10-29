@@ -211,10 +211,10 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		*  Get email input for login
 	* id: password-input
 		* JSX tag type: input, type: password
-		*get password input for login
+		* get password input for login
 	* id: login-button
 		* JSX tag type: button
-		*onClick: onGetLogin
+		* onClick: onGetLogin
 	* id: create-account-button
 		* JSX tag type: button
 		* onClick: onCreateAccount
@@ -555,8 +555,8 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 	* Does not have add-exercise-button, show-statistics-button
 * Field
 	* id: add-to-workout
-	* JSX tag type: button
-		*onClick: onAddWorkout
+	        * JSX tag type: button
+		* onClick: onAddWorkout
 * Function
 	* onAddWorkout
 		* Selected exercise is added to the workout detail, and corresponding information is posted to the server
