@@ -205,10 +205,10 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 * Fields
 	* id: FitVox-Header
 		* JSX tag type: h1
-		* contains the header for the site
+		* Contain the header for the site
 	* id: email-input
 		* JSX tag type: input, type: email
-		*  get email input for login
+		*  Get email input for login
 	* id: password-input
 		* JSX tag type: input, type: password
 		*get password input for login
@@ -223,43 +223,43 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* onClick: onForgetPassword
 * Functions
 	* onGetLogin
-		* validate the email and password input
+		* Validate the email and password input
 		* Alert "Wrong email or Password" if the invalid input is given
 		*  If the input is valid, get user info, exercise list per user and workout list per user from the server and store in the Redux store
 		* Redirct to /main
 	* onCreateAccount
-		* redirect to /create_account
+		* Redirect to /create_account
 	* onForgetPassword
-		* redirect to /forget_password
+		* Redirect to /forget_password
 		
 ##### CreateAccount
 * Routing: /create_account
-	* Can accessed only when the user is not logged in
+	*Accessible only when the user is not logged in
 	* If the user is logged in, the user will be redirected to /main
 * Fields
 	* id: new-email-input 
 		* JSX tag type: input, type: email
-		* get new email that will be used to create account
+		* Get new email that will be used to create account
 	* id: new-password-input
 		* JSX tag type: input, type: password
-		* get new password that will be used to create account
+		* Get new password that will be used to create account
 	* id: new-password-check
 		* JSX tag type: input, type: password
-		* check if the password is same 
+		* Check if the password is same 
 	* id: username-input
 		* JSX tag type: input, type: text
-		* get user name that will be used inside the FitVox application
+		* Get user name that will be used inside the FitVox application
 	* id: create-account-button
 		* JSX tag type: button
 		* onClick: onCreateAccountHandler
 * Functions
 	* onCreateAccountHandler
-		* check if the email already exists
-		* check if the password satisfies the condition
-			* should be longer than 6 characters, should include both alphabet and number
-		* check if the same password is given for new-password-input and new-password-check
-		* if the above conditions are satisfied, post the new user info to the server, and redirect to /login
-		* if the above conditions aren't satisfied, alert about which conditions are violated, and stay in the page
+		* Check if the email already exists
+		* Check if the password satisfies the condition
+			* Should be longer than 6 characters, should include both alphabet and number
+		* Check if the same password is given for new-password-input and new-password-check
+		* If the above conditions are satisfied, post the new user info to the server, and redirect to /login
+		* If the above conditions aren't satisfied, alert about which conditions are violated, and stay in the page
 
 ##### Logout
 * Will appear in every page after the user is logged in
@@ -269,16 +269,16 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* onClick: onGetLogout
 * Functions
 	* onGetLogout
-		* logout the user, and redirect to /login
+		* Logout the user, and redirect to /login
 		
 ##### ForgetPassword
 * Routing: /forget_password
-	* Can accessed only when the user is not logged in
+	* Accessible only when the user is not logged in
 	* If the user is logged in, the user will be redirected to /main
 * Fields
 	* id: email-input
 		* JSX tag type: input, type: email
-		*  get email input to find password for	
+		*  Get email input to find password for	
 	* id: send-password
 		* JSX tag type: button
 		* onClick: onSendPassword
@@ -304,12 +304,12 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* Show current setting as the default
 		* id: min-input
 			* JSX tag type: input, type: number
-			* get minute input for the default breaktime
-			* should be integer bigger than 0
+			* Get minute input for the default breaktime
+			* Should be integer bigger than 0
 		* id: second-input
 			* JSX tag type: input, type: number
-			* get second input for the default breaktime
-			* should be integer between 0 and 59 (inclusive)
+			* Get second input for the default breaktime
+			* Should be integer between 0 and 59 (inclusive)
 	* id: voice-partner-setting
 		* JSX tag type: div
 		* Establish settings for the voice partner
@@ -361,12 +361,83 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* JSX tag type: input, type: checkbox
 		* Show the statistics of the selected entries in the chart
 		* Choosable entries: Big3, Squat, Deadlift, Benchpress
-		
-		
 
-	
-	
+##### Main
+* Routing: /main
+	* Accessible only when the user is logged in
+	* Redirect / to /main after the user logged in
 
+* Field
+	* Calendar for the current month using the Calendar component
+	* id: previous-month-button
+		* JSX tag type: button
+		* onClick: handleClickPrev
+	* id: next-month-button
+		* JSX tag type: button
+		* onClick: handleClickNext
+	*id: timeframe-statstics-button
+		* JSX tag type: button
+		*onClick: toTimeframeStats
+		
+* Function
+	*  handleClickPrev
+		* Update the state of the container that the calendar for the previous month can be rendered
+	* handleClickNext
+		* Update the state of the container that the calendar for the next month can be rendered
+	* toTimeframeStats	
+		* Redirect to /time_stats
+		
+##### TimeframeStatistic
+* Routing: /time_stats
+	* Accessible only when the user is logged in
+* For the selected time frame, show how many sets are done for each body part and how many workouts are done in total. 
+
+*Field
+	* id: start-date
+		* JSX tag type: input, type: date
+		* Show the date of the one week before the current day as the default
+	* id: end-date
+		* JSX tag type: input, type: date
+		* Show the current date as the default
+		
+##### Exercise List
+* Routing: /exercise_list
+	*  Accessible only when the user is logged in
+
+* Field
+	* id: search-bar
+		* JSX tag type: input, type: text
+		* Show selected value(muscle type and exercise type) and tags
+	* id: search-button
+		* JSX tag type: button
+		* onClick: onAddTag
+	* MuscleTypeIcon
+		* Render the MuscleTypeIcon components when first routed to page
+	* ExerciseTypeIcon
+		* Render the ExerciseTypeIcon components when the muscle type is selected
+	* ExerciseEntry
+		* Render the ExerciseEntry components when the  muscle type and exercise type are selected
+	* id: add-exercise-button
+		* JSX tag type: button
+		* onClick: onAddExercise
+	* id: show-bookmark
+		* JSX tag type: input, type: checkbox
+		* onChange: onShowBookmark
+	*id: show-statistics-button
+		* JSX tag type: button
+		* Showed when muscle type and exercise type are selected(and maybe some tags are added)
+		* onClick: onShowStatistics
+
+* Function
+	* onAddTag
+		* Add tag so that it can be showed on the search-bar
+		* Display ExerciseEntry components corresponding to added tag
+	* onAddExercise
+		* Redirect to /exercise_list/add_exercise
+	*onShowBookMark
+		* Show only bookmarked ExerciseEntry components
+	* onShowStatistics
+		* Redirect to /exercise_list/stats
 
 #### Components
 
