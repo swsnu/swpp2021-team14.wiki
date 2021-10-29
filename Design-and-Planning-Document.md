@@ -209,7 +209,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 | Add Exercise List    | /api/user/:id/exercise_list/<br /><br />POST new exercise entry on the exercise list | Exercise List(Per User)                               |
 | Exercise Detail Page | /api/user/:id/exercise_list/:exercise_id/<br /><br />GET details about the selected exercise<br />PUT add new tags for the selected exercise | Exercise Entry(Per User)                              |
 | Workout Detail Page  | /api/user/:id/workout_list/:workout_id/<br /><br />GET details about the selected workout<br />POST new workout for the selected day | Workout Entry                                         |
-| Workout Add Page     | /api/user/:id/workout_list/:workout_id<br /><br />PUT add new exercise to the workout | Workout Entry                                         |
+| Workout Add Page     | /api/user/:id/workout_list/:workout_id/<br /><br />PUT add new exercise to the workout | Workout Entry                                         |
 
 ## Design Details
 We haven't discussed about deleting entries yet. We will add about deleting entries soon for both frontend design and backend design.
