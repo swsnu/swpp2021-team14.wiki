@@ -561,12 +561,45 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 	* onAddWorkout
 		* Selected exercise is added to the workout detail, and corresponding information is posted to the server
 		
-	
-
 #### Components
+##### Calendar
+* Renders the calendar of given month
+
+##### MenuButton
+* Button that will appear in every page after the user logged in
+* Field
+	* id: menu-button
+		* JSX tag type: button
+		* onClick: Show following buttons on the sidebar of the page
+			* id: personal-setting-button:  redirect to /setting
+			* id: user-info-button: redirect to /userinfo
+			* id: exercise-list-button: redirect to /exercise_list
+##### BackButton
+* Button that will appear in every after the user logged in
+* Field
+	* id: back-button
+		* JSX tag type: button
+		* onClick: onBackButton
+* Function
+	* onBackButton
+		* Move back to the page where the user came from
+	
+##### MuscleTypeIcon
+* Shows the image and name of the muscle type
+* If clicked, the muscle type should be added to the search bar
+
+##### ExerciseTypeIcon
+* Shows the image, name, number of corresponding exercises of the exercise type
+* If clicked, the exercise type should be added to the search bar
+		
+##### ExeciseEntry
+* Show the image(if exists), name, tag list of the specific exercise
+* Show if the specific exercise is bookmarked
+* If clicked, redirect to /exercise_list/:exercise_name
 
 
-
+##### Set
+* Show the weight, repetition, break time of the set of the exercise done in the workout
 
 ## Implementation Plan
 
