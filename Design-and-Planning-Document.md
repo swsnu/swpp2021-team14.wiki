@@ -123,7 +123,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 
-#### Search with muscle
+##### Search with muscle
 
 ![Exercise List](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Muscle).png)
 
@@ -131,7 +131,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 
-#### Search with exercise type
+##### Search with exercise type
 
 ![Exercise list type](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type).png)
 
@@ -139,7 +139,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 
-#### Search with tags
+##### Search with tags
 
 ![Exercise list tag](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Tag).png)
 
@@ -150,7 +150,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 
-### Selected Statistics Page(/exercise_list/stats)
+#### Selected Statistics Page(/exercise_list/stats)
 
 ![selected stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Selected_Stats.png)
 
@@ -158,7 +158,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 
-### Add Exercise List Page(/exercise_list/add)
+#### Add Exercise List Page(/exercise_list/add)
 
 ![Add Exercise](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise.png)
 
@@ -174,15 +174,15 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 
-### Exercise Detail Page(/exercise_list/:exercise_name)
+#### Exercise Detail Page(/exercise_list/:exercise_name)
 
 
 
-### Workout Detail Page(/:yyyymmdd)
+#### Workout Detail Page(/:yyyymmdd)
 
 
 
-### Workout Add Page(/:yyyymmdd/add)
+#### Workout Add Page(/:yyyymmdd/add)
 ### Controller
 
 ## Design Details
