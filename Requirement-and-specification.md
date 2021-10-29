@@ -6,6 +6,7 @@ FitVox is a web service that utilizes TTS and voice recognition to enhance fitne
 ##
 ## Document Revision History
 Rev. 1.0 2021-10-16 - initial version
+Rev. 1.0.1 2021-10-30 - Updated UI
 ##
 
 ## Customer 
@@ -425,7 +426,7 @@ Acceptance test:
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type%20Tag).png)
 
 #### Can filter with Tags
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Filter with Tag.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Filter%20with%20Tag.png)
 
 #### Can filter exercises which are marked as favorite
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Favorite).png)
