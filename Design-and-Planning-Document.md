@@ -1,7 +1,7 @@
 # Design and Planning Document
-FitVox \n
-Design and Planning Documment \n
-21/10/30, \n
+FitVox  
+Design and Planning Documment  
+21/10/30,  
 Version 1.0
 
 ## Document Revision History
