@@ -426,7 +426,7 @@ Acceptance test:
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type%20Tag).png)
 
 #### Can filter with Tags
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Filter%20with%20Tag.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Filter%20with%20Tag).png)
 
 #### Can filter exercises which are marked as favorite
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Favorite).png)
