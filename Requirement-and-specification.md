@@ -372,60 +372,97 @@ Acceptance test:
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/storyboard.png)
 
 ### Login Page
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/login.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Login_page.png)
+
+### Create Account Page
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Create_Account.png)
+
+### Forget Password Page
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Forget_Password.png)
 
 ### Main Page
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/main_page.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Main_page.png)
 
-#### Main menu in  main page
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/main_menu_in_main_page.png)
+#### Main menu in main page
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Main_Menu.png)
 
 #### Timeframe Statistics from main page
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/main_page_statistics.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Timeframe_Statistics.png)
 
 ### Personal Setting
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/personal_setting.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Personal_Setting.png)
+
+#### Can change hardness with drop-down list
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Personal_Setting(Hardness).png)
 
 ### User Info
 
+#### User information: Summary
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Summary).png)
 
 #### User information: Body statistics
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/user_information_body_statistics.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Body_Stats).png)
+
+#### User information: Body statistics toggle graphs
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Body_toggle).png)
 
 #### User information: Big 3 statistics
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/user_infromation_big3.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big 3).png)
+
+#### User information: Big 3 statistics toggle graphs
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big 3_toggle).png)
 
 ### Exercise List
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_bodypart.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Muscle).png)
 
 #### Can search with body part
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_exercise_type.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type).png)
 
 #### Can search with Exercise Type
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_tag.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Tag).png)
+
+#### Can add search tag by typing and clicking add button
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type_Tag).png)
 
 #### Can filter with Tags
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_tag_filtering.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Filter with Tag.png)
 
 #### Can filter exercises which are marked as favorite
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_favorite.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Favorite).png)
 
 #### Statistics about filtered exercises
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_list_partial_statistics.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Selected_Stats.png)
 
 #### Can add new exercise
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/add_exercise.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise.png)
 
 #### Can add new body part
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/add_exercise_new_bodypart.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise(Body).png)
 
 #### Can add new exercise type
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/add_exercise_new_exercise_type.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise(Type).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise(New_Type).png)
+
+#### Can add new tags
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise(Type_Tag).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise(Add_Tag).png)
+
+#### Can check as favorite
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise(Favorite).png)
 
 ### Detail Page of Selected Exercise
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail.png)
+
 #### Can add new tag
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/exercise_detail.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Type Tag).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Add Tag).png)
+
+#### Can delete tag
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Delete Tag).png)
+
+#### Can switch chart to volume chart
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Volume).png)
 
 ### Exercise List of Specific Date
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/specific_date.png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Workout_Detail.png)
 ##### 
