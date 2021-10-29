@@ -506,6 +506,60 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 	* onAddTag
 		* Add the tag with the given tag-input, and post it to server
 		* Added tag will be shown on the screen
+##### WorkOutDetail
+* Routing: /:yyyymmdd
+	*  Accessible only when the user is logged in
+	* Referring the WorkOutDetail of specific day
+		* yyyy represents year, mm represents month, dd represents date
+* Field
+	* id: workout-date
+		* JSX tag type: h2
+		* Displays the date when the workout is done
+	*id: workout-entries
+		* JSX tag type: div
+		* Render the WorkOutEntry containers corresponding to the date
+	*id: add-work-out-button	
+		* JSX tag type: button
+		*onClick: onAddWorkout
+	*id: start-voice-partner-button
+		* JSX tag type: button
+		*onClick: onStartVoicePartner
+
+*Function
+	* onAddWorkout
+		* Redirect to /:yyyymmdd/add
+	* onStartVoicePartner
+		* Not specified yet
+		
+##### WorkOutEntry
+*Field
+	* id: exercise-name
+		* JSX tag type: h2
+		* Display the name of the exercise for the workout
+	*id: set-list
+		* JSX tag type: div
+		* Render Set components corresponding to the specific exercise in the workout
+	* id: add-set-button
+		* JSX tag type: button
+		*onClick: onAddSet
+* Function
+	* onAddSet
+		* Show the input fields to add weight, repetition, and break time for the new set
+		* Add the set to the set-list, and post it to the server
+		
+##### WorkOutAdd
+* Routing: /:yyyyymmdd/add
+	*  Accessible only when the user is logged in
+* Almost identical to ExerciseList
+	* Has the same search mechanism for the exercise using muscle type, exercise type, and tags
+	* Does not have add-exercise-button, show-statistics-button
+* Field
+	* id: add-to-workout
+	* JSX tag type: button
+		*onClick: onAddWorkout
+* Function
+	* onAddWorkout
+		* Selected exercise is added to the workout detail, and corresponding information is posted to the server
 
 #### Components
 
