@@ -407,10 +407,10 @@ Acceptance test:
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Body_toggle).png)
 
 #### User information: Big 3 statistics
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big 3).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big%203).png)
 
 #### User information: Big 3 statistics toggle graphs
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big 3_toggle).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big%203_toggle).png)
 
 ### Exercise List
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Muscle).png)
@@ -422,7 +422,7 @@ Acceptance test:
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Tag).png)
 
 #### Can add search tag by typing and clicking add button
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type_Tag).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type%20Tag).png)
 
 #### Can filter with Tags
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Filter with Tag.png)
@@ -454,11 +454,11 @@ Acceptance test:
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail.png)
 
 #### Can add new tag
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Type Tag).png)
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Add Tag).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Type%20Tag).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Add%20Tag).png)
 
 #### Can delete tag
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Delete Tag).png)
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Delete%20Tag).png)
 
 #### Can switch chart to volume chart
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail(Volume).png)
