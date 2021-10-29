@@ -195,7 +195,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 - Let users add new workout in specific date.
 
 ### Controller
-| View                 | Controller                                                   | Model                                                 |
+| iew                  | Controller                                                   | Model                                                 |
 | -------------------- | ------------------------------------------------------------ | ----------------------------------------------------- |
 | Login                | /api/user/:id/<br /><br />GET validation info<br />PUT logged in | User                                                  |
 | Create Account       | /api/user/<br /><br />POST new user                          | User                                                  |
@@ -209,7 +209,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 | Add Exercise List    | /api/user/:id/exercise_list/<br /><br />POST new exercise entry on the exercise list | Exercise List(Per User)                               |
 | Exercise Detail Page | /api/user/:id/exercise_list/:exercise_id/<br /><br />GET details about the selected exercise<br />PUT add new tags for the selected exercise | Exercise Entry(Per User)                              |
 | Workout Detail Page  | /api/user/:id/workout_list/:workout_id/<br /><br />GET details about the selected workout<br />POST new workout for the selected day | Workout Entry                                         |
-| Workout Add Page     | /api/user/:id/workout_list/:workout_id/<br /><br />PUT add new exercise to the workout | Workout Entry                                         |
+| Workout Add Page     | /api/user/:id/workout_list/:workout_id/<br />PUT add new exercise to the workout<br /><br />/api/user/:id/workout_list/<br />POST new workout for the selected day | Workout Entry<br />Workout List                       |
 
 ## Design Details
 We haven't discussed about deleting entries yet. We will add about deleting entries soon for both frontend design and backend design.
@@ -618,21 +618,21 @@ We haven't discussed about deleting entries yet. We will add about deleting entr
 * Show the weight, repetition, break time of the set of the exercise done in the workout
 
 ### Backend Design
-
 | Model                    | API                                                   | GET                                                          | POST                                                         | PUT                                                          | DELETE |
 | ------------------------ | ----------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------ |
 | User                     | /api/user/                                            | X                                                            | Create new account                                           | X                                                            | X      |
-|                          | /api/user/:id/                                        | Get a specific userinfo when forget a password               | X                                                            | Login                                                        | X      |
+|                          | /api/user/:id/                                        | Get a specific userinfo when forget a password               | X                                                            | Login, Logout                                                | X      |
 | Personal Settings        | /api/user/:id/personal_settings/                      | Get personal settings of a specific user                     | X                                                            | Modified Personal Setting                                    | X      |
 | Statistics               | /api/user/:id/statistics/                             | Get statistics of a specific user                            | X                                                            | Update statistics of a specific usesr                        | X      |
 | Exercise Entry(Default)  | /api/exercise/                                        | X                                                            | X                                                            | X                                                            | X      |
-| Exercise List(Per User)  | /api/user/:id/exercise_list/                          | Get exercise list of a specific user                         | Create exercise list from the default exercise entries when the user create account | Modify hardness Setting                                      | X      |
-| Exercise Entry(Per User) | /api/user/:id/exercise_list/:exercise_id/             | Get detail for the exercise of a specific user               | Add new exercise                                             | Bookmark a specific exercise                                 | X      |
+| Exercise List(Per User)  | /api/user/:id/exercise_list/                          | Get exercise list of a specific user                         | Add new exercise on the exercise list for a specific user    | Modify hardness Setting                                      | X      |
+| Exercise Entry(Per User) | /api/user/:id/exercise_list/:exercise_id/             | Get detail for the exercise of a specific user               | X                                                            | Bookmark a specific exercise                                 | X      |
 |                          | /api/user/:id/exercise_list/:exercise_id/exerciseTag/ | Get tags for the exercise of a specific user                 | Add new tag for a specific exercise                          | X                                                            | X      |
 |                          | /api/user/:id/exercise_list/:exercise_id/1RMList/     | Get 1RM statistics for the exercise of a specific user       | X                                                            | Update statistics based on the new workout                   | X      |
 |                          | /api/user/:id/exercise_list/:exercise_id/volumeList/  | Get volume statistics for the exercise of a specific user    | X                                                            | Update statistics based on the new workout                   | X      |
-| Workout Entry            | /api/user/:id/workout_list/:workout_id/               | Get workout detail of a specific user for a specific day     | Make Workout of a specific user for a new day                | Add new exercise to a workout of a specific user for a specific day | X      |
-|                          | /api/user/:id/workout_list/:workout_id/:set_id        | Get information about a specific set of a specific workout of a specific user for a specific day | Add new set to a  specific workout of a specific user for a specific day | X                                                            | X      |
+| Workout List             | /api/user/:id/workout_list/                           | Get workout list to display on the calendar of a specific user | Make Workout of a specific user for a new day                | X                                                            | X      |
+| Workout Entry            | /api/user/:id/workout_list/:workout_id/               | Get workout detail of a specific user for a specific day     | X                                                            | Add new exercise to a workout of a specific user for a specific day | X      |
+|                          | /api/user/:id/workout_list/:workout_id/:set_id/       | Get information about a specific set of a specific workout of a specific user for a specific day | Add new set to a  specific workout of a specific user for a specific day | X                                                            | X      |
 
 
 ## Implementation Plan
