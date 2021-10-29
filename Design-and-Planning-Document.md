@@ -288,6 +288,81 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* If the user with email input exists, send the password to the given email
 		* Else, alert "No user with the given email"
 		
+##### PersonalSetting
+* Routing: /setting
+	* Accessible only when the user is logged in
+* Fields
+	* id: hardness
+	* Dropdown list that shows the hardness level that can be chosen 
+		* Show current setting as the default
+		* The choosable hardness levels are as follows
+			* Home Training: Show exercises for home training
+			* Gym Beginner: Show only the basic exercises that can be done in the gym
+			* More than Intermediate: Show all exercises that can be done in th egym
+	* id: default-break-time
+		* JSX tag type: div
+		* Show current setting as the default
+		* id: min-input
+			* JSX tag type: input, type: number
+			* get minute input for the default breaktime
+			* should be integer bigger than 0
+		* id: second-input
+			* JSX tag type: input, type: number
+			* get second input for the default breaktime
+			* should be integer between 0 and 59 (inclusive)
+	* id: voice-partner-setting
+		* JSX tag type: div
+		* Establish settings for the voice partner
+		* Not specified yet.
+	* id: change-settings
+		* JSX tag type: button
+		* onClick: onChangeSetting
+* Functions
+	* onChangeSetting
+		* Stay on the current page(/setting) 
+		* Display the changed settings
+		* Post the changed settings on the server
+
+##### UserInfo
+* Routing: /userinfo
+	* Accessible only when the user is logged in
+* There are three tabs that can be displayed on this page : Summary / Body Statistics / Big3
+* Common Fields
+	* id: summary-tab-button
+		* JSX tag type: button
+		* onClick: show Summary Tab
+	* id: bodystats-tab-button
+		* JSX-tag-type: button
+		* onClick: show Body Statistics Tab
+	* id: big3-tab-button
+		* JSX tag type: button
+		* onClick: show Big3 Tab
+	* The button only corresponding to the current tab will be filled
+	
+* Fields for Summary Tab
+	* id: body-information-summary
+		* JSX tag type: div, aligned left
+		* Show current values for body weight, body fat percentage, skeletatl muscle mass of the user
+	* id: big3-summary
+		* JSX tag type: div, aligned right
+		* Show current weights for Big3 total, Squat, Deadlift, Benchpress of the user
+*  Fields for Body Tab
+	*id: body-chart
+		* Implement using Chart.js
+	*id: body-checkbox
+		* JSX tag type: input, type: checkbox
+		* Show the statistics of the selected entries in the chart
+		* Choosable entries: body weight, body fat percentage, skeletal muscle mass
+		
+*  Fields for Big3 Tab
+	*id: big3-chart
+		* Implement using Chart.js
+	*id: big3-checkbox
+		* JSX tag type: input, type: checkbox
+		* Show the statistics of the selected entries in the chart
+		* Choosable entries: Big3, Squat, Deadlift, Benchpress
+		
+		
 
 	
 	
