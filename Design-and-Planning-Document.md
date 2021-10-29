@@ -532,16 +532,16 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* Not specified yet
 		
 ##### WorkOutEntry
-*Field
+* Field
 	* id: exercise-name
 		* JSX tag type: h2
 		* Display the name of the exercise for the workout
-	*id: set-list
+	* id: set-list
 		* JSX tag type: div
 		* Render Set components corresponding to the specific exercise in the workout
-	* id: add-set-button
+	*  id: add-set-button
 		* JSX tag type: button
-		*onClick: onAddSet
+		* onClick: onAddSet
 * Function
 	* onAddSet
 		* Show the input fields to add weight, repetition, and break time for the new set
@@ -560,6 +560,8 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 * Function
 	* onAddWorkout
 		* Selected exercise is added to the workout detail, and corresponding information is posted to the server
+		
+	
 
 #### Components
 
