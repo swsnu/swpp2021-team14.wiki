@@ -438,6 +438,74 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 		* Show only bookmarked ExerciseEntry components
 	* onShowStatistics
 		* Redirect to /exercise_list/stats
+##### AddExercise
+* Routing: /exercise_list/add
+	*  Accessible only when the user is logged in
+
+* Field
+	* id: exercise-name
+		* JSX tag type: input, type: text
+		* Get name for the new exercise
+	* id: muscle-type
+		* JSX tag type: input
+		* Want to use dropdown bar
+		* Get muscle type for the new exercise
+	* id:  exercise-type
+		* JSX tag type: input
+		* Want to use dropdown bar
+			* Last entry for the dropdown bar will be "Add New Exercise"
+			* If "Add new Exercise" is selected, input field(type: text) to get the new exercise type will appear below this field
+	* id: tag-creation
+		*JSX tag type: div
+		*id: new-tag-name
+			* JSX tag type: input, type: text
+			* Get name for the tag
+		*id: add-tag-button
+			* JSX tag type:  button
+			* onClick: onAddTag
+	* id: favorite
+		* Not specified yet
+	* id: picture
+		* Not specified yet
+	* id: confirm-button
+		* JSX tag type: button
+		* onClick: onConfirm
+
+* Function
+	* onAddTag
+		* Add the tag with the given input
+		* Display the added tag
+	*onConfirm
+		* Post the new exercise with given information to the server
+	
+##### ExerciseDetail
+* Routing: /exerciselist/:exercisename
+	*  Accessible only when the user is logged in
+* Field
+	*  id: exercise-image
+		* JSX tag type: Not decided yet
+		*  Show the image for the exercise if it exists in the DB
+	* id: tag-list
+		* JSX tag type: div
+		* Tag components corresponding to the selected exercise will be rendered
+	* id: tag-input
+		* JSX tag type: input, type: text
+		* Get the name of the tag
+	* id: add-tag-button
+		* JSX tag type: button
+		* Enabled only when there exists some input in the tag-input 
+		*onClick: onAddTag
+	* id: exercise-statistics
+		* JSX tag type: div
+		* Will implement chart using Chart.js
+		* id: chart-checkbox
+			* Show only the selected entries in the chart
+				* Choosable entries: 1RM / Volume
+				* Only one entry can displayed in the chart
+* Function
+	* onAddTag
+		* Add the tag with the given tag-input, and post it to server
+		* Added tag will be shown on the screen
 
 #### Components
 
