@@ -146,7 +146,8 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 - Users can search exercises with tags.
 - Users can filter search results by clicking 'Favorite' button.
 - If users click 'Add tag' button, received tag is added to search bar and filter exercises with that tag.
-- If users click 'Selected Statistics' button, nevigate to selected statistics page. 
+- If users click 'Selected Statistics' button, nevigate to selected statistics page.
+- If users click specific exercise, nevigate to exercise detail page.
 
 
 
@@ -175,14 +176,24 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 
 #### Exercise Detail Page(/exercise_list/:exercise_name)
+![Exercise detail](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail.png)
 
+- Let users check specific information about selected exercise list.
+- Users can add new tag or delete tag in this page.
+- Users can change graphs among grapg of 1RM and graph of Volume.
 
 
 #### Workout Detail Page(/:yyyymmdd)
+![workout detail](https://github.com/swsnu/swpp2021-team14/blob/main/images/Workout_Detail.png)
 
+- Let users check workouts of specific date.
+- Users can add new workout by clicking 'add workout' button.
+- Users can start voice partner by 'Start Voice Partner' button.
 
 
 #### Workout Add Page(/:yyyymmdd/add)
+- Let users add new workout in specific date.
+
 ### Controller
 
 ## Design Details
