@@ -636,6 +636,27 @@ We haven't discussed about deleting entries yet. We will add about deleting entr
 
 
 ## Implementation Plan
+| Page             | Feature                                 | Difficulty(1~5) | Sprints | Assignee | Challenges             |
+| ---------------- | --------------------------------------- | --------------- | ------- | -------- | ---------------------- |
+| Login            | login                                   | 2               | 3       | 김재연   |                        |
+| Create Account   | create account                          | 2               | 2       | 김주형   |                        |
+| Forget Password  | forget password                         | 4               | 4       | 김주형   | Sending Email          |
+| Main Page        | calendar                                | 2               | 2       | 박홍근   |                        |
+| Exercise List    | searching engine                        | 4               | 3       | 김재연   |                        |
+|                  | categorizing exercises with tag         | 4               | 3       | 김재연   |                        |
+|                  | showing selected statistics             | 4               | 3       | 박홍근   | Chart.js               |
+| Exercise Detail  | checking details for selected exercises | 3               | 4       | 박홍근   | Chart.js               |
+|                  | adding new tags for exercise            | 2               | 4       | 김주형   |                        |
+|                  | bookmarking exercise as favorite        | 3               | 4       | 김주형   |                        |
+| Personal Setting | setting hardness                        | 3               | 3       | 김주형   |                        |
+|                  | setting default break time              | 3               | 3       | 김주형   |                        |
+|                  | Voice Partner personalization           | 5               | 5       | 김재연   | Integrating Google TTS |
+| User Information | summary                                 | 2               | 5       | 김주형   |                        |
+|                  | body statistics                         | 4               | 5       | 박홍근   | Chart.js               |
+|                  | big 3 statistics                        | 4               | 5       | 박홍근   | Chart.js               |
+| Workout Detail   | count partner                           | 5               | 4       | 김재연   | Integrating Google TTS |
+|                  | add workout                             | 3               | 4       | 김재연   |                        |
+
 
 ## Testing Plan
 
