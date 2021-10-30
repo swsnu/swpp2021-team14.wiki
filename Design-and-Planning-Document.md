@@ -660,4 +660,19 @@ We haven't discussed about deleting entries yet. We will add about deleting entr
 
 
 ## Testing Plan
+### Unit Test
 
+We are going to execute unit test for every components, reducers, modules and models whenever we are going to commit codes to github. Expected code coverage percentage is more than 80%
+
+For frontend features such as components, containers, reducers, we are going to use Jest and Enzyme as we learn through homeworks and lab practice sessions.
+
+For backend features(Django) such as modules and models, we are going to use Python Unit Test.
+
+ 
+
+### Functional Test
+
+Every API will be tested with Jest, Enzyme(Frontend) and Python Unit Test(Backend). We will mock to replicate interaction between frontend and backend, and to replicate clients and models of django.
+
+
+### Acceptance  & Integration Test
