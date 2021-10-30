@@ -4,6 +4,12 @@ Design and Planning Documment
 21/10/30,  
 Version 1.0
 
+## Members
+
+- Kim Jae-yeon, github id: jaeyeonkim99
+- Kim Ju-Hyeong, github id: davekjh
+- Park Hong-geun, github id: tonypark7277
+
 ## Document Revision History
 Rev. 1.0 2021-10-30 - initial version
 
