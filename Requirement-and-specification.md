@@ -6,7 +6,7 @@ FitVox is a web service that utilizes TTS and voice recognition to enhance fitne
 ##
 ## Document Revision History
 Rev. 1.0 2021-10-16 - initial version
-Rev. 1.0.1 2021-10-30 - Updated UI
+Rev. 1.0.1 2021-10-30 - Updated UI and User stories
 ##
 
 ## Customer 
