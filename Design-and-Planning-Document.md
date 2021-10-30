@@ -196,7 +196,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 - Let users add new workout in specific date.
 
 ### Controller
-| iew                  | Controller                                                   | Model                                                 |
+| view                 | Controller                                                   | Model                                                 |
 | -------------------- | ------------------------------------------------------------ | ----------------------------------------------------- |
 | Login                | /api/user/:id/<br /><br />GET validation info<br />PUT logged in | User                                                  |
 | Create Account       | /api/user/<br /><br />POST new user                          | User                                                  |
