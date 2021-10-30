@@ -24,7 +24,7 @@ This is where our FitVox service differentiates from other workout logging servi
 ## User Stories
 ### Log In
 
-#### Feature: User Authentication (Sprint2)
+#### Feature: User Authentication (Sprint3)
 * Actors: User, not logged-in
 
 * Precondition: User must be not logged in
@@ -88,7 +88,7 @@ This is where our FitVox service differentiates from other workout logging servi
     * WHEN the user inputs updated info
     * THEN the user can check the “User info” again to check updated info
 
-#### Feature: Personal workout history(Sprint 5)
+#### Feature: Personal workout history(Sprint 4)
 * Actors: User, logged in
 * Preconditions: User must be logged in
 * Triggers: User clicks “Personal workout history”
@@ -281,7 +281,7 @@ Acceptance test:
 	* WHEN the user hits the button "Add new Exercise"
 	* THENError message should display
 
-#### Feature: Adding new tags for the exercise (Sprint 3)
+#### Feature: Adding new tags for the exercise (Sprint 4)
 * Actors: User, logged in
 * Preconditions: User must be logged in, user must be in the detail page for an exercise
 * Trigger: the user clicks "Add new tag" button with the tag content
@@ -294,7 +294,7 @@ Acceptance test:
 	* THEN the barbel row has the new tag "barbel", and the user moves to Exercise List page
 	* THEN the barbel row will showed if we select icon 'Back' and 'Row', and add tag the tag barbel
 	
-#### Feature: Bookmarking exercises (Sprint 3)
+#### Feature: Bookmarking exercises (Sprint 4)
 * Actors: User logged in
 * Preconditions: User must be logged in, user must be in the Exercise list page, and selects the muscle type and exercise types so that the exercise entries are displayed
 * Trigger: User clicks the star icon in the exercise entry
