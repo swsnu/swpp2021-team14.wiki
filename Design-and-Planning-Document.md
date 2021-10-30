@@ -676,3 +676,6 @@ Every API will be tested with Jest, Enzyme(Frontend) and Python Unit Test(Backen
 
 
 ### Acceptance  & Integration Test
+All user stories should be covered. To do that, we are going to use E2E test to check whether there is any missing user stories or not.
+
+Whenever we are going to commit and merge changes to main branch, to sure that project works properly without any errors or bugs when successively working units come together, we are going to execute integration test with Travis Ci and SonarCloud.
