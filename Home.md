@@ -7,4 +7,4 @@ Welcome to the swpp2021-team14 wiki!
 [Design and Planning Document](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document)
 
 # MidPresentation
-[MidPresentation]()
+[MidPresentation](https://github.com/swsnu/swpp2021-team14/wiki/MidPresentation)
