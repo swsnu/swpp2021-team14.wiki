@@ -5,3 +5,6 @@ Welcome to the swpp2021-team14 wiki!
 
 # Sprint 2
 [Design and Planning Document](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document)
+
+# MidPresentation
+[MidPresentation]()
