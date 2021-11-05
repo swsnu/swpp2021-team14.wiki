@@ -13,7 +13,7 @@
 >* Short explanation about ML feature: TTS + (ASR & NLU)
 
 ## Live Demo
-### Pages will be covered
+### Pages that will be covered
  - Login page
  - Create-Account page
  - Main page
@@ -21,14 +21,14 @@
  - Personal Setting page
 
 ### Live Demo Sequence
-1. User enter, redirects to login page
-2. User makes account through create-account page
-3. User login with created account
-4. After login success, user redirects to main page
+1. User enters, and is redirected to login page
+2. User makes an account through the create-account page
+3. User logins with the created account
+4. After login success, user is redirected to main page
 5. User presses Menu button
-6. User changes personal settings through personal-setting page
-7. User searches exercise with exercise list page
->- User searches with muscle type icon
->- User searches with exercise type icon
+6. User changes personal settings through the personal-setting page
+7. User searches exercise with the exercise list page
+>- User searches with muscle type icons
+>- User searches with exercise type icons
 >- User searches with tags
-8. User logout
+8. User logouts
