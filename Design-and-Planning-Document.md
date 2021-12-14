@@ -688,3 +688,7 @@ Every API will be tested with Jest, Enzyme(Frontend) and Python Unit Test(Backen
 All user stories will be tested through E2E tests. For E2E tests, we will try to use Nightwatch, but if we failed to get used to Nigthwatch, we will conduct human testing and record the results. 
 
 Also, we will conduct Continuous Integration tests whenever we merge the implementations to the main branch of remote repository. We will use Travis CI and SonarCloud for the Continuous Integration tests.
+
+## Changelog
+- V 1.0 : Initial
+- V 2.0 : Changes to Voice Partner Design 
