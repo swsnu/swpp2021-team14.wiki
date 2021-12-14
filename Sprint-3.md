@@ -57,4 +57,4 @@ Implemented the following:
 ## Miscellaneous 
 - Added New Superuser Credentials to the Database
 - Added test codes to cover most of the codes
-- Prepared for the Midterm Presentation: [Midterm Presentation](https://github.com/swsnu/swpp2021-team14/wiki/MidPresentation)
+- Prepared for the [Midterm Presentation](https://github.com/swsnu/swpp2021-team14/wiki/MidPresentation)
