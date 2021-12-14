@@ -18,7 +18,12 @@
     - [x]  maintain login
 
 - Exercise List
-    - [x]  maintain login
-    - [x]  maintain login
-    - [x]  maintain login
+    - [x]  Search Exercise
+    - [x]  Tag Filtering
+    - [x]  Add Exercise
+- Personal Settings
+    - [x]  Change Personal Settings
+
+## Login
+
 
