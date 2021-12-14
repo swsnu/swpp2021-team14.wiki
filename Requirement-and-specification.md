@@ -109,25 +109,14 @@ This is where our FitVox service differentiates from other workout logging servi
 #### Feature: Voice Partner Personalization(Sprint 5)
 * Actors: User, logged in
 * Preconditions: User must be logged in
-* Triggers: The user selects the “Voice Partner Personalization menu”
+* Triggers: Voice Partner menu
 * Scenario:
-    * The user selects a BGM from the PC to be put into the playlist
     * The user selects a TTS voice setting
-    * The user selects a voice sample to be synchronized into TTS
-* Exceptions:
-    * Input file is not an audio file
-    * Input sample cannot be extracted from
 
 * Acceptance test
-    * GIVEN that the user selects the “Personalization” menu
-    * THEN a screen for taking an audio file input should pop up
-    * WHEN an audio file is selected
-   * WHEN BGM is selected
-    * THEN the music playlist should be updated
-    * WHEN voice sample is selected
-    * THEN the Voice Partner tries to make a working TTS from the sample
-     * WHEN the user selects a template voice
-    * THEN the Voice Partner sets the TTS to selected template
+    * GIVEN that the user selects the “Voice Partner” menu
+    * WHEN the user sets up the voice partner
+    * THEN the Voice Partner should be set up for the selected exercise
   
 
 
