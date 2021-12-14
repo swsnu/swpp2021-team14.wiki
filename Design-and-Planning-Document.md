@@ -86,8 +86,8 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ![personal_setting](https://github.com/swsnu/swpp2021-team14/blob/main/images/Personal_Setting.png)
 
-- Users can check and modify their personal settings such as hardness, default break time, BGM of voice partner and voice setting of voice partner.
-- Users can choose specific hardness of exercise, BGM, and voice setting by using drop-down list.
+- Users can check and modify their personal settings such as hardness, default break time, and voice partner settings.
+- Users can choose specific hardness of exercise and voice setting by using drop-down list.
 - If users click 'Change' button, save modified settings and adjust those settings in current page.
 - If users can go back to main page by clicking 'Home' button.
 
@@ -657,7 +657,7 @@ We haven't discussed about deleting entries yet. We will add about deleting entr
 |                  | bookmarking exercise as favorite        | 3               | 4       | 김주형   |                        |
 | Personal Setting | setting hardness                        | 3               | 3       | 김주형   |                        |
 |                  | setting default break time              | 3               | 3       | 김주형   |                        |
-|                  | Voice Partner personalization           | 5               | 5       | 김재연   | Integrating Google TTS |
+|                  | Voice Partner                           | 5               | 5       | 김재연   | Integrating Google TTS |
 | User Information | summary                                 | 2               | 5       | 김주형   |                        |
 |                  | body statistics                         | 4               | 5       | 박홍근   | Chart.js               |
 |                  | big 3 statistics                        | 4               | 5       | 박홍근   | Chart.js               |
