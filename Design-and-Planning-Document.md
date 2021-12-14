@@ -2,6 +2,7 @@
 FitVox  
 Design and Planning Documment  
 Version [1.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/4e64c4ad5fef37a15cc8d75c9c2b1fd229aa9521)
+
 Version [2.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/acec4e47668cbcd87c3989ec46244fa9dcde1707)
 
 ## Members
