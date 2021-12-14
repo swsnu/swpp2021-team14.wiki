@@ -54,7 +54,7 @@ Implemented the following:
 
 ## Coverage Report
 - Frontend
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Coverage%20Image/sp3frontend.png) 
+- ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Coverage%20Image/sp3frontend.png) 
 
 - Backend
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Coverage%20Image/sp3backend.png) 
+- ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Coverage%20Image/sp3backend.png) 
