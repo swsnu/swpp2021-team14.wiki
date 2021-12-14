@@ -7,7 +7,7 @@ Version 1.0
 ## Members
 
 - Kim Jae-yeon, github id: jaeyeonkim99
-- Kim Ju-Hyeong, github id: davekjh
+- Kim Joo-Hyeong, github id: davekjh
 - Park Hong-geun, github id: tonypark7277
 
 ## Document Revision History
@@ -16,7 +16,7 @@ Rev. 1.0 2021-10-30 - initial version
 ## System Architecture
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/SystemArchitecture.png) 
 
-Firstly, our FitVox project will follow the client-server model consists of frontend and backend. Specifically, the frontend will be implemented using React and Redux. The backend will be implemented using Django, and will use MySQL as DB backends. Also, we will use Google TTS service(or may be other TTS tools such as Tactron2) to provide voice partner. Secondly, our FitVox project will follow the MVC paradigm. The details for Model, View, and Controller will be introduced in following sections.
+Firstly, our FitVox project will follow the client-server model of frontend and backend. The frontend will be implemented using React and Redux, and the backend will be implemented using Django, and will use MySQL as DB backends. Also, we will use Google TTS service(or may be other TTS tools such as Tactron2) to provide voice partner. Secondly, our FitVox project will follow the MVC paradigm. The details for Model, View, and Controller will be introduced in the following sections.
 
 ### Model
 ![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Model.png) 
@@ -26,9 +26,9 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 ![login](https://github.com/swsnu/swpp2021-team14/blob/main/images/Login_page.png)
 
-- Let users sign in with their account.
-- if users click log-in button and given email and password are valid, nevigate to main page.
-- if users click 'Create Account' button, nevigate to create account page.
+- Lets users sign in with their account.
+- If users click 'Login' button, and given email and password are valid, nevigate to main page.
+- If users click 'Create Account' button, nevigate to create account page.
 - If users click 'Forget Password' button, nevigate to forget password page.
 
 
@@ -47,7 +47,7 @@ Firstly, our FitVox project will follow the client-server model consists of fron
 
 ![forget_password](https://github.com/swsnu/swpp2021-team14/blob/main/images/Forget_Password.png)
 
-- Let users find their password with email address which users enter for sign up.
+- Users can find their password with email address which users enter for sign up.
 - After users click 'Send Password' button, send password through email to given email address.
 
 
