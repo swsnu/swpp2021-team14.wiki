@@ -8,3 +8,6 @@ Welcome to the swpp2021-team14 wiki!
 
 # MidPresentation
 [MidPresentation](https://github.com/swsnu/swpp2021-team14/wiki/MidPresentation)
+
+# Sprint 3
+[Sprint 3](https://github.com/swsnu/swpp2021-team14/wiki/Sprint-3)
