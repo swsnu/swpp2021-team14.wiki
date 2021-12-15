@@ -6,7 +6,7 @@ Version [1.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-
 
 Version [2.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/acec4e47668cbcd87c3989ec46244fa9dcde1707) 14/12/21
 
-Version [3.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/13824383e99070d9b0f45a5755cfd7ae82800d3e) 15/12/21
+Version [3.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/f508047bf54c7135a27e3233a8ac4de0e8810e10) 15/12/21
 
 
 ## Members
