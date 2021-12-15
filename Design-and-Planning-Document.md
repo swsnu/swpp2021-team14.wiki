@@ -27,31 +27,31 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 ### View
 #### Login Page(/login)
 
-![login](https://github.com/swsnu/swpp2021-team14/blob/main/images/Login_page.png)
+![login](https://github.com/swsnu/swpp2021-team14/blob/main/images/LoginRev.png)
 
-- Lets users sign in with their account.
-- If users click 'Login' button, and given email and password are valid, nevigate to main page.
-- If users click 'Create Account' button, nevigate to create account page.
-- If users click 'Forget Password' button, nevigate to forget password page.
+- Users can sign in with their account.
+- If users click 'Login' button, and given email and password are valid, navigate to main page.
+- If users click 'Create Account' button, navigate to create account page.
+- If users click 'Forget ID or Password' button, navigate to reset password page.
 
 
 
 #### Create Account Page(/create_account)
 
-![create_account](https://github.com/swsnu/swpp2021-team14/blob/main/images/Create_Account.png)
+![create_account](https://github.com/swsnu/swpp2021-team14/blob/main/images/CreateAccountRev.png)
 
-- Let users create their own account with their email address, password, and username.
-- Users should their password by re-typing their password.
-- If users click 'Create New Account' button, nevigate to main page when creation successes.
+- Let users create their own account with their username, email address and password
+- Users should check their password by re-typing their password.
+- If users click 'Create Account' button, navigate to login page upon success.
 
 
 
 #### Forget Password Page(/forget_password)
 
-![forget_password](https://github.com/swsnu/swpp2021-team14/blob/main/images/Forget_Password.png)
+![forget_password](https://github.com/swsnu/swpp2021-team14/blob/main/images/ResetPasswordRev.png)
 
 - Users can find their password with email address which users enter for sign up.
-- After users click 'Send Password' button, send password through email to given email address.
+- After users click 'Reset Password' button, send reset link through email to given email address.
 
 
 
