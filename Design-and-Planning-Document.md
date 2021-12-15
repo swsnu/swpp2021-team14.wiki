@@ -86,7 +86,7 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ![timeframe stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Timeframe_Statistics.png)
 
-- Users can check statistics for exercises which are done between given time interval
+- Users can check statistics of exercises for the given date interval
 
 
 
@@ -94,11 +94,11 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ![personal_setting](https://github.com/swsnu/swpp2021-team14/blob/main/images/Personal_Setting.png)
 
-- Users can check and modify their personal settings such as hardness, default break time, and voice partner settings.
-- Users can choose specific hardness of exercise and voice setting by using drop-down list.
-- If users click 'Change' button, save modified settings and adjust those settings in current page.
-- If users can go back to main page by clicking 'Home' button.
-
+- Users can check and modify their personal settings such as hardness and break time
+- Users can choose hardness of exercise specifically by using a drop-down list.
+- Users can input default break timer for general purposes.
+- If users click 'Change' button, save the modified settings and adjust those settings in current page.
+- If users can go back to main page by clicking 'Back Arrow' button.
 
 
 #### User Information Page(/userinfo)
@@ -107,8 +107,8 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ![User Information](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Summary).png)
 
-- Let users can get summary informations about Body and Big 3(Squat, Deadlift, Benchpress).
-- Users can move to 'Body Statistics' tab or 'Big 3' tab by clicking corresponding buttons.
+- Let users can get information such as Bodily status or 1RM info.
+- Users can move to 'Body Statistics' tab or 'Big 3' tab by clicking the corresponding buttons.
 
 
 
@@ -116,9 +116,7 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ![user information body stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Body_Stats).png)
 
-- Let users check graphs of Body statistics such as 'Body weight', 'Skeletal Muscle Mass', and 'Body fat percentage'.
-- Users can toggle some graphs by clicking check-box.
-
+- Let users check changes for the Body statistics such as 'Body weight', 'Skeletal Muscle Mass', and 'Body fat percentage' in a graph log format.
 
 
 ##### Big 3 tab
