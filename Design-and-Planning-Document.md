@@ -46,38 +46,43 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 
 
-#### Forget Password Page(/forget_password)
+#### Reset Password Page(/reset-password)
 
 ![forget_password](https://github.com/swsnu/swpp2021-team14/blob/main/images/ResetPasswordRev.png)
 
-- Users can find their password with email address which users enter for sign up.
+- Users can find their password with email address which users entered for signup.
 - After users click 'Reset Password' button, send reset link through email to given email address.
 
 
 
 #### Main Page(/main)
 
-![main_page](https://github.com/swsnu/swpp2021-team14/blob/main/images/Main_page.png)
+![main_page](https://github.com/swsnu/swpp2021-team14/blob/main/images/MainRev.png)
 
-- Let users can check their workout list day by day for current month.
-- If users click 'Previous Month' button or 'Next month' button, users can check workout list for previous month or next month.
-- Users can move to Workout Detail page by clicking specific date on calendar.
-- If users click 'Timeframe statatistics' button, negivate to Timeframe Statistics page.
-
-
-
-#### Main Menu
-
-![main_menu](https://github.com/swsnu/swpp2021-team14/blob/main/images/Main_Menu.png)
-
-- Users can use Menu with 'Menu' button.
-- If users click 'Personal Setting' button, nevigate to personal setting page.
-- If users click 'User Info' button, nevigate to user information page.
-- If users clcik 'Exercise List' button, nevigate to exercise list page.
+- Users can check their workout summary for each day.
+- Users can navigate to the specific month by the implemented calendar.
+- Users can move to Workout Detail page by clicking "MOVE" below the calendar.
+- If users click 'GET SUMMARY' button, displays the workout summary for the day.
 
 
 
-#### Timeframe Statistic(/time_stats)
+#### Main Menu Sidebar
+
+![main_menu](https://github.com/swsnu/swpp2021-team14/blob/main/images/MMsidebarRev.png)
+
+- Users can open the side Menu with the 'Menu' icon.
+- If users click 'Logout' button, log out the user.
+- If users click 'Main Page' button, navigate to the main page with the calendar
+- If users click 'Personal Setting' button, navigate to the personal setting page.
+- If users click 'User Info' button, navigate to the user information page.
+- If users click 'Exercise List' button, navigate to the exercise list page.
+
+- If users click the 'Timeframe statics' icon, navigate to the Timeframe statistics page.
+- If users click the '?' icon, display help for the main page.
+
+
+
+#### Timeframe Statistics(/time_stats)
 
 ![timeframe stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Timeframe_Statistics.png)
 
