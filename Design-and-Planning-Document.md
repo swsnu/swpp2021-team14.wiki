@@ -22,7 +22,7 @@ Rev. 1.0 2021-10-30 - initial version
 Firstly, our FitVox project will follow the client-server model of frontend and backend. The frontend will be implemented using React and Redux, and the backend will be implemented using Django, and will use MySQL as DB backends. Also, we will use Google TTS service(or may be other TTS tools such as Tactron2) to provide voice partner. Secondly, our FitVox project will follow the MVC paradigm. The details for Model, View, and Controller will be introduced in the following sections.
 
 ### Model
-![](https://github.com/swsnu/swpp2021-team14/blob/main/images/Model.png) 
+![](https://github.com/swsnu/swpp2021-team14/blob/main/images/ModelRev.png) 
 
 ### View
 #### Login Page(/login)
