@@ -132,82 +132,87 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 #### Exercise List Page(/exercise_list)
 
+![Exercise List](https://github.com/swsnu/swpp2021-team14/blob/main/images/MuscleTypeSearchRev.png)
+
 ##### General
 
-- If users click 'Add Exercise' button, nevigate to add exercise page.
+- This page is also used for the "Add Exercise to Workout" function.
+- Users can add new exercises to the personal database.
+- Users can choose between the full list of exercises, or bookmarked exercises.
 
 
+##### Search with muscle type
 
-##### Search with muscle
 
-![Exercise List](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Muscle).png)
-
-- Let users search exercises with muscle they want to train.
-
+- From the list of muscles, the user can select which part of the body he/she wants to train.
 
 
 ##### Search with exercise type
 
-![Exercise list type](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Type).png)
+![Exercise list type](https://github.com/swsnu/swpp2021-team14/blob/main/images/ExerciseTypeSearchRev.png)
 
-- Users can search more specifically by clicking  exercise type.
+- After selecting the muscle part they want to train, users can select which specific exercise he/she wants to do.
 
 
 
 ##### Search with tags
 
-![Exercise list tag](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_List(Tag).png)
+![Exercise list tag](https://github.com/swsnu/swpp2021-team14/blob/main/images/TagSearchRev.png)
 
-- Users can search exercises with tags.
-- Users can filter search results by clicking 'Favorite' button.
-- If users click 'Add tag' button, received tag is added to search bar and filter exercises with that tag.
-- If users click 'Selected Statistics' button, nevigate to selected statistics page.
-- If users click specific exercise, nevigate to exercise detail page.
+- Users can search for specific exercises within the applied filter with tags.
+- Users can add/remove exercises from the favorite bookmark by clicking 'Favorite' button.
+- If users click 'Add tag' button, input tag is added to the search bar and further filters exercises with that tag.
+- If users click 'Selected Statistics' button, navigate to selected statistics page.
+- If users click a specific exercise, navigate to the clicked exercise detail page.
 
 
 
 #### Selected Statistics Page(/exercise_list/stats)
 
-![selected stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Selected_Stats.png)
+![selected stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/SelectedStatsRev.png)
 
-- Let users get statistics about exercises which are filtered by searching sequence of exercise list page.
+- Let users get statistics about the exercises which are filtered by searching sequence of exercise list page.
 
 
 
-#### Add Exercise List Page(/exercise_list/add)
+#### Add new Exercise List Page(/exercise_list/add)
 
-![Add Exercise](https://github.com/swsnu/swpp2021-team14/blob/main/images/Add_Exercise.png)
+![Add Exercise](https://github.com/swsnu/swpp2021-team14/blob/main/images/AddExerciseRev.png)
 
-- Let users add their own exercises which not in exercise list.
-- Users can set exercise name.
-- Users can choose Body parts with drop-down list of body parts
-- Users can choose exercise type with drop-down list of selected body part.
-- Users can add new exercise type by typing new exercise type when users select 'Add new exercise type'  among drop-down list.
-- Users can add tags for exercise by typing tags and clicking add button.
-- Users can set that as favorite exercise.
-- Users can add picture of jesture of exercise by clicking  'Select Picture'.
+- Lets users to add their own exercises which are not in the exercise list.
+- Users can set custom exercise name.
+- Users can choose Body parts that are trained from a drop-down list of body parts
+- Users can choose exercise type form a drop-down list of exercises which corresponds to the body part selected above.
+- If there are no pre-registered exercise type in the drop-down list, users can register a custom type of exercise.
+- Users can add tags for exercise by inputting tags and clicking "Add Tag" button.
+- Users can decide whether to register the new exercise as a favorite exercise or not.
 - Users can save new exercise by clicking 'Confirm' button after filling boxes.
 
 
 
 #### Exercise Detail Page(/exercise_list/:exercise_name)
-![Exercise detail](https://github.com/swsnu/swpp2021-team14/blob/main/images/Exercise_Detail.png)
+![Exercise detail](https://github.com/swsnu/swpp2021-team14/blob/main/images/ExerciseDetailRev.png)
 
-- Let users check specific information about selected exercise list.
-- Users can add new tag or delete tag in this page.
-- Users can change graphs among grapg of 1RM and graph of Volume.
+- Let users check on information about the selected exercise.
+- Users can add new tags or delete tags in this page.
+- Users can select whether to view graphs as a graph of 1RM or a graph of Volume.
 
 
 #### Workout Detail Page(/:yyyymmdd)
-![workout detail](https://github.com/swsnu/swpp2021-team14/blob/main/images/Workout_Detail.png)
+![workout detail](https://github.com/swsnu/swpp2021-team14/blob/main/images/WorkoutDetailRev.png)
 
-- Let users check workouts of specific date.
-- Users can add new workout by clicking 'add workout' button.
+- Lets users to check workout information of specific date.
+- Users can input their current Body Weight, Skeletal Muscle weight and Body Fat Ratio to be tracked for the User Information page.
+- Users can add exercises to the workout list for the day.
+- From the added exercise for the day, users can add sets for the workout session. Users also can select whether to use voice partner to count for them.
 - Users can start voice partner by 'Start Voice Partner' button.
 
 
 #### Workout Add Page(/:yyyymmdd/add)
-- Let users add new workout in specific date.
+
+![workout add](https://github.com/swsnu/swpp2021-team14/blob/main/images/AddToWorkoutRev.png)
+- Let users add new workout to the specific date.
+- Uses the same page mechanisms as filtering for the exercise list, but upon finally selecting a specific exercise, adds it to the workout detail page instead of showing the exercise detail page.
 
 ### Controller
 | view                 | Controller                                                   | Model                                                 |
