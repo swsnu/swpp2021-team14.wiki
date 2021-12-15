@@ -703,3 +703,4 @@ Also, we will conduct Continuous Integration tests whenever we merge the impleme
 - V 1.0 : Initial
 - V 2.0 : Changes to Voice Partner Design 
 - V 3.0 : Changes to the system architecture & Models to reflect final version more accurately
+- V 4.0 : Changes to the views to reflect final version more accurately
