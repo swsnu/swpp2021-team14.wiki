@@ -86,7 +86,7 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 #### Timeframe Statistics(/time_stats)
 
-![timeframe stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/Timeframe_Statistics.png)
+![timeframe stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/TimeFrameStatsRev.png)
 
 - Users can check statistics of exercises for the given date interval
 
@@ -94,7 +94,7 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 #### Personal Setting Page(/setting)
 
-![personal_setting](https://github.com/swsnu/swpp2021-team14/blob/main/images/Personal_Setting.png)
+![personal_setting](https://github.com/swsnu/swpp2021-team14/blob/main/images/PersonalSettingRev.png)
 
 - Users can check and modify their personal settings such as hardness and break time
 - Users can choose hardness of exercise specifically by using a drop-down list.
@@ -107,7 +107,7 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ##### Summary tab
 
-![User Information](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Summary).png)
+![User Information](https://github.com/swsnu/swpp2021-team14/blob/main/images/UserInfoSumRev.png)
 
 - Let users can get information such as Bodily status or 1RM info.
 - Users can move to 'Body Statistics' tab or 'Big 3' tab by clicking the corresponding buttons.
@@ -116,17 +116,17 @@ Firstly, our FitVox project will follow the client-server model of frontend and 
 
 ##### Body Statistics tab
 
-![user information body stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Body_Stats).png)
+![user information body stats](https://github.com/swsnu/swpp2021-team14/blob/main/images/UserInfoBodyRev.png)
 
 - Let users check changes for the Body statistics such as 'Body weight', 'Skeletal Muscle Mass', and 'Body fat percentage' in a graph log format.
 
 
 ##### Big 3 tab
 
-![user information of big 3](https://github.com/swsnu/swpp2021-team14/blob/main/images/User_Info(Big%203).png)
+![user information of big 3](https://github.com/swsnu/swpp2021-team14/blob/main/images/UserInfoBig3Rev.png)
 
-- Let users check graphs of statistics of Big 3, Squat, Deadlift, and Benchpress.
-- Users can toggle some graphs by clicking check-box of target entry.
+- Let users check graphs for statistics of Big 3, Squat, Deadlift, and Benchpress.
+- Users can toggle between volume and one RM.
 
 
 
