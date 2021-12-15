@@ -6,6 +6,8 @@ Version [1.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-
 
 Version [2.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/acec4e47668cbcd87c3989ec46244fa9dcde1707) 14/12/21
 
+Version [3.0](https://github.com/swsnu/swpp2021-team14/wiki/Design-and-Planning-Document/13824383e99070d9b0f45a5755cfd7ae82800d3e) 15/12/21
+
 
 ## Members
 
@@ -695,3 +697,4 @@ Also, we will conduct Continuous Integration tests whenever we merge the impleme
 ## Changelog
 - V 1.0 : Initial
 - V 2.0 : Changes to Voice Partner Design 
+- V 3.0 : Changes to the system architecture & Models to reflect final version more accurately
